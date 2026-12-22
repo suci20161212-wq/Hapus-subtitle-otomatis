@@ -1,0 +1,5 @@
+name: "hapus_subtitle_otomatis"
+title: "Hapus Subtitle Otomatis"
+description: "Menghapus subtitle dari video milik sendiri atau berizin secara otomatis dengan deteksi zona teks, pilihan metode crop blur delogo bar atau buang track, preview sebelum sesudah, dan verifikasi frame."
+category: "Work and knowledge"
+include_in_prompt: true
